@@ -1,0 +1,34 @@
+{
+  "name": "@pegora/biome-config",
+  "version": "0.0.0",
+  "description": "Shared Biome configuration",
+  "keywords": [
+    "biome",
+    "shared-config",
+    "code-quality",
+    "linting",
+    "formatting",
+    "pegora"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pegoraio/biome-config.git"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/tenedev"
+  },
+  "license": "Apache-2.0",
+  "files": [
+    "biome.json",
+    "configs"
+  ],
+  "main": "./biome.json",
+  "exports": {
+    ".": "./biome.json",
+    "./off-fmt": "./configs/off-fmt.json"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": "^2"
+  }
+}
