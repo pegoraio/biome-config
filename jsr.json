@@ -1,4 +1,3 @@
-
 {
   "$schema": "https://jsr.io/schema/config-file.v1.json",
   "name": "@pegora/biome-config",
@@ -9,11 +8,6 @@
     "./off-fmt": "./configs/off-fmt.json"
   },
   "publish": {
-    "include": [
-      "biome.json",
-      "configs/",
-      "README.md",
-      "LICENSE"
-    ]
+    "include": ["biome.json", "configs/", "README.md", "LICENSE"]
   }
 }
